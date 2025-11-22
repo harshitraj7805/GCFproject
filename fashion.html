@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fashion - The Art of Self-Expression</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --muted:#707683;
+      --accent:#ff6b6b;
+      --gap:18px;
+      --max-width:1200px;
+    }
+
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #c9d6e2, var(--bg));
+      color:#232b3b;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:36px 18px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:16px;
+      margin-bottom:25px;
+    }
+
+    header h1{
+      margin:0;
+      font-size:clamp(20px,3.2vw,28px);
+      letter-spacing:-0.2px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:var(--gap);
+      align-items:start;
+    }
+
+    @media (max-width: 1000px){
+      .grid{ grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 620px){
+      .grid{ grid-template-columns: repeat(1,1fr); }
+    }
+
+    .product{
+      background:var(--card);
+      border-radius:12px;
+      padding:12px;
+      box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+      transition:transform .18s ease, box-shadow .18s ease;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      height:100%;
+    }
+
+    .product:hover{
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(17,24,39,0.12);
+    }
+
+    figure{
+      margin:0;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      align-items:center;
+    }
+
+    .product img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:8px;
+      display:block;
+      background:linear-gradient(90deg,#f0f0f0,#fafafa);
+      transition:transform .18s ease;
+    }
+
+    .product a{
+      display:block;
+      width:100%;
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .product a:focus img, .product a:hover img{
+      transform:scale(1.02);
+    }
+
+    figcaption{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      padding:6px 2px 0 2px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .price{
+      font-weight:700;
+      color:#0f172a;
+      font-size:16px;
+    }
+
+    .actions{
+      display:flex;
+      gap:8px;
+      align-items:center;
+      justify-content:space-between;
+      margin-top:auto;
+    }
+
+    .btn{
+      padding:8px 12px;
+      border-radius:10px;
+      background:linear-gradient(90deg,#111827,#0f172a);
+      color:white;
+      border:none;
+      font-size:13px;
+      cursor:pointer;
+      text-decoration:none;
+    }
+
+    .small{
+      background:transparent;
+      border:1px solid #e6e9ef;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:10px;
+      text-decoration:none;
+      font-size:13px;
+    }
+
+    footer{
+      margin-top:26px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .product figure, .product figcaption { width:100% }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Fashion — The Art of Self-Expression</h1>
+    </header>
+
+    <main class="grid">
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Lymio-Jackets-Lightweight-Outwear-J-05-Black-L/dp/B0FMDLC4BD/ref=sr_1_5?crid=2XMMMRTRLITCC&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4aofuxirbU1njXW0K_1bEddhNtXMj_jVLuLFQckX9lJvx9m9trWpSHtd1wUBo_8z1T9xs183W0pXmyO3l_EOhAGgCd0sucswVkJ9QfK74fA9_4g_BuSn3u2zesStd8rmQhX1CJjGoaa9dfBiGWCctzLpNI3OdFww9wicAYS8ydT6qwvqJM1135s3UodjWu-T9XFQO-3jHZ8v2eFK-6vqx5rccvmHUzA3bHFI9jZ-WyjNb9faZuwxN1U_2qG_gvUEc.hm3HHzS3u6Mcdmx-0hnESRu32tW7cbbI8hUn3X8seJg&dib_tag=se&keywords=fashion&qid=1763732637&sprefix=fashion%2Caps%2C283&sr=8-5" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61N03oj9kyL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 1">
+          </a>
+          <figcaption>
+            <span class="price">₹999</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Lymio-Jackets-Lightweight-Outwear-J-9-Grey-XL/dp/B0FK9JPFYP/ref=sr_1_12?crid=2J0YOM6VARGCO&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4aofuxirbU1njXW0K_1bEddhNtXMj_jVLuLFQckX9lJvx9m9trWpSHtd1wUBo_8z1T9xs183W0pXmyO3l_EOhAGgCd0sucswVkJ9QfK74fA9_4g_BuSn3u2zesStd8rmQhX1CJjGoaa9dfBiGWCctzLpNI3OdFww9wicAYS8ydT6qwvqJM1135s3UodjWu-T9XFQO-3jHZ8v2eFK-6vqx5rccvmHUzA3bHFI9jZ-WyjNb9faZuwxN1U_2qG_gvUEc.hm3HHzS3u6Mcdmx-0hnESRu32tW7cbbI8hUn3X8seJg&dib_tag=se&keywords=fashion&qid=1763732767&sprefix=%2Caps%2C263&sr=8-12" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61YT6E6bWvL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 2">
+          </a>
+          <figcaption>
+            <span class="price">₹1,299</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/DEELMO-Stylish-Solid-Casual-Sleeves/dp/B0DPL6NQG4/ref=sr_1_18?crid=2J0YOM6VARGCO&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4aofuxirbU1njXW0K_1bEddhNtXMj_jVLuLFQckX9lJvx9m9trWpSHtd1wUBo_8z1T9xs183W0pXmyO3l_EOhAGgCd0sucswVkJ9QfK74fA9_4g_BuSn3u2zesStd8rmQhX1CJjGoaa9dfBiGWCctzLpNI3OdFww9wicAYS8ydT6qwvqJM1135s3UodjWu-T9XFQO-3jHZ8v2eFK-6vqx5rccvmHUzA3bHFI9jZ-WyjNb9faZuwxN1U_2qG_gvUEc.hm3HHzS3u6Mcdmx-0hnESRu32tW7cbbI8hUn3X8seJg&dib_tag=se&keywords=fashion&qid=1763732767&sprefix=%2Caps%2C263&sr=8-18" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61R1R+tsmLL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 3">
+          </a>
+          <figcaption>
+            <span class="price">₹799</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/GoSriKi-Bandhani-Printed-Straight-TURAE-RED-GS_M_Red_Medium/dp/B0D1CQ3P2Y/ref=sr_1_8?crid=1IMXTNKMQJBSM&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4HZKAvPYbN1LRbXym74dSxlD-w6bylJC1heRCqD5Gm9z-a_RGZTkTmSAsfpxPSp1rbESDVuNL3snEXFDFuCcA8NEu9dr3kZWqSWRooITbvf1BXN-6MQ3qalZjTbBHU0h2kLUu99AaZHS2QHq2lhgzm1-1USHYMBcSTD8LInedOHEKNAOf5-SLCxLLjOJufhEDOoCqmuAYgiDOd_giyogm_6VstsWX1SKSqwJXbTkndktb9faZuwxN1U_2qG_gvUEc.mMNFDlIM3VuFu-6NIwJxoD7QwrkyS-RlPe0yXMSv7Yg&dib_tag=se&keywords=fashion&qid=1763743357&sprefix=%2Caps%2C278&sr=8-8" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/610InQb9rTL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 4">
+          </a>
+          <figcaption>
+            <span class="price">₹1,499</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDWB8BZ5/ref=sr_1_10?crid=1IMXTNKMQJBSM&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4HZKAvPYbN1LRbXym74dSxlD-w6bylJC1heRCqD5Gm9z-a_RGZTkTmSAsfpxPSp1rbESDVuNL3snEXFDFuCcA8NEu9dr3kZWqSWRooITbvf1BXN-6MQ3qalZjTbBHU0h2kLUu99AaZHS2QHq2lhgzm1-1USHYMBcSTD8LInedOHEKNAOf5-SLCxLLjOJufhEDOoCqmuAYgiDOd_giyogm_6VstsWX1SKSqwJXbTkndktb9faZuwxN1U_2qG_gvUEc.mMNFDlIM3VuFu-6NIwJxoD7QwrkyS-RlPe0yXMSv7Yg&dib_tag=se&keywords=fashion&qid=1763743357&sprefix=%2Caps%2C278&sr=8-10" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71I53evweVL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 5">
+          </a>
+          <figcaption>
+            <span class="price">₹699</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Sun-Fashion-Lifestyle-Chanderi-KD4_Cream_2XL/dp/B0DY7F3Y7V/ref=sr_1_44?crid=1IMXTNKMQJBSM&dib=eyJ2IjoiMSJ9.yWVj2LnrIfIbPh29vo44fAlOjQh8F_YkwE93SK_8jT4HZKAvPYbN1LRbXym74dSxlD-w6bylJC1heRCqD5Gm9z-a_RGZTkTmSAsfpxPSp1rbESDVuNL3snEXFDFuCcA8NEu9dr3kZWqSWRooITbvf1BXN-6MQ3qalZjTbBHU0h2kLUu99AaZHS2QHq2lhgzm1-1USHYMBcSTD8LInedOHEKNAOf5-SLCxLLjOJufhEDOoCqmuAYgiDOd_giyogm_6VstsWX1SKSqwJXbTkndktb9faZuwxN1U_2qG_gvUEc.mMNFDlIM3VuFu-6NIwJxoD7QwrkyS-RlPe0yXMSv7Yg&dib_tag=se&keywords=fashion&qid=1763743357&sprefix=%2Caps%2C278&sr=8-44" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51eCsW402SL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 6">
+          </a>
+          <figcaption>
+            <span class="price">₹1,099</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/FINIVO-FASHION-Textured-Shirts-Stylish/dp/B0DFWY31ZF/ref=sr_1_4_sspa?crid=IAZ9J7VT71QA&dib=eyJ2IjoiMSJ9.GpLguNJ95K0UJM9lUmmUF54sBZfVxMmCjG1pvRp4QyK12QmqiE2BMu5NSMVoUSjAO3naJvKB2EWqDaYwjsoJswP05cNcNDp4Kz7vrjk-Ye3He4-COn9UnQdEu0O8B3lkHU3uxx4RXgEsV6ToxjeLwrCQFgWKaXOO4sfZzkO-uatm6_CFLy7IRCQ3bo5lbne7DSkqhdSfdOz0K6Kzu1158M9uvLzmxrS-fP_qUjWFG1-gTft_Ewgh8uQ2MxFuvptrRmniWrKCxq3ikfLFzO_yM3aMd99Y-uR90xQLY2IgESQ.0ACzDrjO0cT6Yo45qRUTtA1uwlX_5NHIpfXq5dMXFUU%26dib_tag%3Dse%26keywords%3Dmens%2Bstylish%2Bshirts%26qid%3D1763743670%26sprefix%3Dmens%2Bstyl%252Caps%252C315%26sr%3D8-4-spons%26aref%3DNNQP9VA9Bm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51yn92oL9fL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 7">
+          </a>
+          <figcaption>
+            <span class="price">₹599</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/CB-COLEBROOK-Regular-Spread-Collar-Casual/dp/B0CGLMT89Z/ref=sr_1_5?crid=IAZ9J7VT71QA&dib=eyJ2IjoiMSJ9.GpLguNJ95K0UJM9lUmmUF54sBZfVxMmCjG1pvRp4QyK12QmqiE2BMu5NSMVoUSjAO3naJvKB2EWqDaYwjsoJswP05cNcNDp4Kz7vrjk-Ye3He4-COn9UnQdEu0O8B3lkHU3uxx4RXgEsV6ToxjeLwrCQFgWKaXOO4sfZzkO-uatm6_CFLy7IRCQ3bo5lbne7DSkqhdSfdOz0K6Kzu1158M9uvLzmxrS-fP_qUjWFG1-gTft_Ewgh8uQ2MxFuvptrRmniWrKCxq3ikfLFzO_yM3aMd99Y-uR90xQLY2IgESQ.0ACzDrjO0cT6Yo45qRUTtA1uwlX_5NHIpfXq5dMXFUU" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71DU0wuXOSL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 8">
+          </a>
+          <figcaption>
+            <span class="price">₹899</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/CB-COLEBROOK-Casual-Button-Fashion-Textured/dp/B0D77N88Q3/ref=sr_1_8?crid=IAZ9J7VT71QA&dib=eyJ2IjoiMSJ9.GpLguNJ95K0UJM9lUmmUF54sBZfVxMmCjG1pvRp4QyK12QmqiE2BMu5NSMVoUSjAO3naJvKB2EWqDaYwjsoJswP05cNcNDp4Kz7vrjk-Ye3He4-COn9UnQdEu0O8B3lkHU3uxx4RXgEsV6ToxjeLwrCQFgWKaXOO4sfZzkO-uatm6_CFLy7IRCQ3bo5lbne7DSkqhdSfdOz0K6Kzu1158M9uvLzmxrS-fP_qUjWFG1-gTft_Ewgh8uQ2MxFuvptrRmniWrKCxq3ikfLFzO_yM3aMd99Y-uR90xQLY2IgESQ.0ACzDrjO0cT6Yo45qRUTtA1uwlX_5NHIpfXq5dMXFUU" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71dF+pDGxIL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 9">
+          </a>
+          <figcaption>
+            <span class="price">₹1,199</span>
+          </figcaption>
+        </figure>
+      </div>
+
+    
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/HypeFashion-Womens-Standard-Length-Regular/dp/B0FRRYL9LC/ref=sr_1_5?crid=3K6VIBYK0DDVF&dib=eyJ2IjoiMSJ9.cEliS-Njyi9E1oyDa9gCTX3K-ClqOKmYAVTjUhDckJvnI08q3z1P1Ne0RTHvZFGgIHM6LlU8puBBdPFsdCqmyh0EJ1U4qaG9t7OHeYgoAr-AiNyauPd31CAWu-6CLlba5FB1e7idkeVqNaPPuZsf6SXW38MXgUpVBzG3xA2wHtMogeQqsQ7XhZJfZHsTfF37KYBeZuMypYHJDIm-uwcSoVUqjPldlObth7U1TXcsrzhmhXbP0lkfG5wDPhdKERuBC6UZgyS8M1vJjqaC764MdBBUMhiil2a29QrOMpNL1Fw.031txoAfodT8hzYxt8YMSfY5Au0aJWr_V6QI-MDbLeY" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51GZH711huL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 10">
+          </a>
+          <figcaption>
+            <span class="price">₹749</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Schsteindar-Classic-Standard-Length-Cropped/dp/B0FWXSPWVF/ref=sr_1_17?crid=3K6VIBYK0DDVF&dib=eyJ2IjoiMSJ9.cEliS-Njyi9E1oyDa9gCTX3K-ClqOKmYAVTjUhDckJvnI08q3z1P1Ne0RTHvZFGgIHM6LlU8puBBdPFsdCqmyh0EJ1U4qaG9t7OHeYgoAr-AiNyauPd31CAWu-6CLlba5FB1e7idkeVqNaPPuZsf6SXW38MXgUpVBzG3xA2wHtMogeQqsQ7XhZJfZHsTfF37KYBeZuMypYHJDIm-uwcSoVUqjPldlObth7U1TXcsrzhmhXbP0lkfG5wDPhdKERuBC6UZgyS8M1vJjqaC764MdBBUMhiil2a29QrOMpNL1Fw.031txoAfodT8hzYxt8YMSfY5Au0aJWr_V6QI-MDbLeY" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51zxryS8tUL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 11">
+          </a>
+          <figcaption>
+            <span class="price">₹649</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/DIMPY-GARMENTS-Solid-Jacket-X-Small/dp/B0CDH7RMKW/ref=sr_1_17?crid=39A891U5QGCH6&dib=eyJ2IjoiMSJ9.bw056qc5t-uDXg4I1E58HVoGHOJskypbjrFdtean_2KgqR1PYtXq0JPLSxK12xJN1Hh8bivwOZk0qyBqVDyqAYD1aKnBsGbN9tRdqAfjsou6sOJHn2PEbtWLWAGsDDQtKLJZnyRYs1B8CeLMx__-8xflM0o_V8SP2yGcbZX-Y7H4ClSTys0a54Z-6uElRdzELaXal-m3QNjxpHvR2s0fmN7dWm2T5IxTO8s9Bdt6na1Ez1traIRPLFU0uFpXoz99bmnUcrqw8Lkn1vjupqq2kxzc4BV3V-EoDOvlGRKNxG8.gJOvKYLAPfxN-sGGZWsOfyvaMdtrzy-kE_eEsviy1HQ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61Y9wxRfdRL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 12">
+          </a>
+          <figcaption>
+            <span class="price">₹1,399</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/GLASGO-Casual-Lightweight-Versatile-Stylish/dp/B0FRZ582SZ/ref=sr_1_7?crid=1YX2B1OU6AV4Z&dib=eyJ2IjoiMSJ9.LWrpl1fMjQL6ES2WKUgFVnVE2xELOJMb5_PuL2oWwbP2ScUmvpTkR2MjxrS2XpN-jOIs8k66vjOIIcAYu7TRNKdYksruWkASYugiwm_bzpeXCMlg3A71DKj4TE53CaP8JXO30JCo7EsmFG0nxZ9bYB7tANY_BGzs1iPXJbiPln8e3JWKwXNNGAgJg0Y2hPYeo0dKhu4_99DJ4nUVSPhYam7Dzcwaqti7L2GLbSoSwXjeA8zB9Qr2dU6mdXsQB7wvBWNnbDZhkw32O8yCoegOS971fS6ICKee_yieNxZ6NlQ.E8vUZbP-Kz0znHWsNzV2flpnXU2zP8aAAqDnBBlMX4A" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61CqfQUvBlL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 13">
+          </a>
+          <figcaption>
+            <span class="price">₹1,599</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/NXTWIN-jecket-Black-Sports-Jacket/dp/B0FTFN52ZP/ref=sr_1_16?crid=1YX2B1OU6AV4Z&dib=eyJ2IjoiMSJ9.LWrpl1fMjQL6ES2WKUgFVnVE2xELOJMb5_PuL2oWwbP2ScUmvpTkR2MjxrS2XpN-jOIs8k66vjOIIcAYu7TRNKdYksruWkASYugiwm_bzpeXCMlg3A71DKj4TE53CaP8JXO30JCo7EsmFG0nxZ9bYB7tANY_BGzs1iPXJbiPln8e3JWKwXNNGAgJg0Y2hPYeo0dKhu4_99DJ4nUVSPhYam7Dzcwaqti7L2GLbSoSwXjeA8zB9Qr2dU6mdXsQB7wvBWNnbDZhkw32O8yCoegOS971fS6ICKee_yieNxZ6NlQ.E8vUZbP-Kz0znHWsNzV2flpnXU2zP8aAAqDnBBlMX4A" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51CHy0AVTKL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 14">
+          </a>
+          <figcaption>
+            <span class="price">₹549</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Lymio-Jackets-Lightweight-Outwear-J-11-Grey-S/dp/B0FKB9RB56/ref=sr_1_14?crid=1YX2B1OU6AV4Z&dib=eyJ2IjoiMSJ9.LWrpl1fMjQL6ES2WKUgFVnVE2xELOJMb5_PuL2oWwbP2ScUmvpTkR2MjxrS2XpN-jOIs8k66vjOIIcAYu7TRNKdYksruWkASYugiwm_bzpeXCMlg3A71DKj4TE53CaP8JXO30JCo7EsmFG0nxZ9bYB7tANY_BGzs1iPXJbiPln8e3JWKwXNNGAgJg0Y2hPYeo0dKhu4_99DJ4nUVSPhYam7Dzcwaqti7L2GLbSoSwXjeA8zB9Qr2dU6mdXsQB7wvBWNnbDZhkw32O8yCoegOS971fS6ICKee_yieNxZ6NlQ.E8vUZbP-Kz0znHWsNzV2flpnXU2zP8aAAqDnBBlMX4A" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71sB8bOhSmL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 15">
+          </a>
+          <figcaption>
+            <span class="price">₹1,249</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/LIBOZA-Embroidered-Kashmiri-V-Neck-Regular/dp/B0FBMFTJNR/ref=sr_1_7?crid=3VK3TOGBBBU2B&dib=eyJ2IjoiMSJ9.X7sy-1ZYGxVrbfmzW7l-Pnw2A4e0PPN_OdS6zdywAzr64TypjPrTJJ2FsUY7V91A68aCoUCwIQwmh_GYe-UwPMYxfA7ZiIUood4wRpo4xkpdz9wpLxvnL3FrbTsqE_17GzzLSkDQpR-dlowEFbRNV9U7qD7kabmzvmoMAZjR5wvqZGWB16nA2u75Dl4usf40KjUDWxWJk4Nad_OK3FrbODL47tn4EoPmReQ-rZoXi7YzE2Xz1ifYEnwhdsXIudZZavUkR07a6Y1YWtYBhNKua8vB6SXsVVxN2Mdhc9-6d8Q" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71SZuoo5Q2L._AC_UL480_FMwebp_QL65_.jpg" alt="Product 16">
+          </a>
+          <figcaption>
+            <span class="price">₹849</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/LIBOZA-Kurti-Women-Chikankari-Lakhnawi/dp/B0DBGNKFJJ/ref=sr_1_23_sspa?crid=TZSCP0QJNBQH&dib=eyJ2IjoiMSJ9.sJAG3mFSUWjYOzdD00Ai-DS3Hi4IadoR24k_X61vcSO_phD1eZkvjm2m5YdxfVj3B8RI0grGEsTotIRrxfKGFXrjrq4OcvR9XV16WNbFIbc1uy8fyfTeSiw6d-4w94wXFZ2Ij2LTGEM05IlohR_HK7nez1NyCejIynmU68Fy9oMAZhSHAmHW5Sjl7PhR_ZioSExolA6AstZN018ahDF91OfpPBnXb6tTi0oSEUNz7h9ThyKPeCmR7WgBHzH-hajpohJxFadC37Dm0Z3FLxpfMoJAweKMfPvtNbmjIAxBBrs" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61Vb26vgAiL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 17">
+          </a>
+          <figcaption>
+            <span class="price">₹1,049</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Amazon-Brand-Myx-Straight-SS17IKKATST02C_Red_Small/dp/B01N11JXY3/ref=sr_1_24_sspa?crid=TZSCP0QJNBQH&dib=eyJ2IjoiMSJ9.sJAG3mFSUWjYOzdD00Ai-DS3Hi4IadoR24k_X61vcSO_phD1eZkvjm2m5YdxfVj3B8RI0grGEsTotIRrxfKGFXrjrq4OcvR9XV16WNbFIbc1uy8fyfTeSiw6d-4w94wXFZ2Ij2LTGEM05IlohR_HK7nez1NyCejIynmU68Fy9oMAZhSHAmHW5Sjl7PhR_ZioSExolA6AstZN018ahDF91OfpPBnXb6tTi0oSEUNz7h9ThyKPeCmR7WgBHzH-hajpohJxFadC37Dm0Z3FLxpfMoJAweKMfPvtNbmjIAxBBrs" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/81kPa1sPPqL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 18">
+          </a>
+          <figcaption>
+            <span class="price">₹1,699</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/YSYB-Dezines-Versatile-Festival-Wedding/dp/B0D5BBWT7N/ref=sr_1_10?crid=195J5HNW66WXS&dib=eyJ2IjoiMSJ9.sDCML2Sch7W6NPwaTfWQyNefovXroMJmT8LdD1O_SB3h3ETS3KsJEM1MFuqsTppvlRr7dOPU05o2ZhIGwtOPv2DDAcYJa9pyHs5oCA7H82nqjiunVQ_zd2DGgiA5DxCexzDEScVoc2Ev6YyIbHykb7MfJO07wgIbdVzM0jznTGtaMtqGt6XGE8PO2NCNh8CR9BWd5ihhOBi7P12tKHpWgGxeD17WldxO59K7kzBOIw9JRATFPsTdAw2Y2LesL6Bzq41j4gWVSJxbRox_xZEJCnfppZeW801dRcVId__8VJ0" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61mWJNxpiYL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 19">
+          </a>
+          <figcaption>
+            <span class="price">₹999</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/SaintX-Formal-Blazer-dri-fit-Fabric/dp/B0FFN9MJPW/ref=sr_1_1?crid=1EY4R9FZ10GGW&dib=eyJ2IjoiMSJ9.nEqb1_iwNa00QK5jKBnwpotunwPfsQ4wk9fpzRhgqTAvZg8SyYf1YtS1fpLgnzoed8H41ttvHS79FcXEXrHl-ToquJgCjOGMG0NviooY9IWS_NgUS9rdNIsOl6inhypF-xVwuETcx6S6HVuo7qWAFwTbKx8AbVk4sbW4dOU5rpFaB6Cy8z7HgwuVTwFBHLNd_QCQOis3PsCPPaE50SRqz1B8R1UbUTyChkDi6eOaRsXkPOCS_IFGFkKpZsj2msG-brV1evMzscUE2gf5Wu8ju6SpFUbNjeoVNqqNjlZNS7E" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61cr6liBkVL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 20">
+          </a>
+          <figcaption>
+            <span class="price">₹2,499</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/HIGHEK-Single-Breasted-Blazer-Green/dp/B0C5J9THXS/ref=sr_1_35?crid=1EY4R9FZ10GGW&dib=eyJ2IjoiMSJ9.nEqb1_iwNa00QK5jKBnwpotunwPfsQ4wk9fpzRhgqTAvZg8SyYf1YtS1fpLgnzoed8H41ttvHS79FcXEXrHl-ToquJgCjOGMG0NviooY9IWS_NgUS9rdNIsOl6inhypF-xVwuETcx6S6HVuo7qWAFwTbKx8AbVk4sbW4dOU5rpFaB6Cy8z7HgwuVTwFBHLNd_QCQOis3PsCPPaE50SRqz1B8R1UbUTyChkDi6eOaRsXkPOCS_IFGFkKpZsj2msG-brV1evMzscUE2gf5Wu8ju6SpFUbNjeoVNqqNjlZNS7E" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61jJ-FqgUfL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 21">
+          </a>
+          <figcaption>
+            <span class="price">₹1,199</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/SHOPAZ-Minute-Readymade-Stitched-Unstitched/dp/B0CNXZPZWS/ref=sr_1_5?crid=AA2MJZWXMNRI&dib=eyJ2IjoiMSJ9.0G9qyYVXYGgZsVWgnHX710OfPtsvo5cjj5dtMPQkVJHaJweizVtEfC4Dmi2WZRgSf4i5iC6Nzbb7ws96kJOiSs2oKA6aCTjBhVx7KDzzKnnxVc88tgZG2hU0PrYdWmfPkni_j0WmXNy7-EKmEwXgRlM_sGCYllPvZ0-FXk1j5ncCQ0VTT10rDye0LDzduP_HazymMNfZ1LtVvzbbI_g9lvjXRjfKEh6uvfRhTOYywzPwK-8x2FJk4B1D97iPMJTzbRpYj6oCHS-Q1rr7SYSrqRwXhhr2XNyauowZl_RB8sg" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/614S6ffBSTL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 22">
+          </a>
+          <figcaption>
+            <span class="price">₹1,349</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/FABIAN-FASHION-Unstitched-Wedding-1700_Maroon/dp/B0DX7C4681/ref=sr_1_9?crid=AA2MJZWXMNRI&dib=eyJ2IjoiMSJ9.0G9qyYVXYGgZsVWgnHX710OfPtsvo5cjj5dtMPQkVJHaJweizVtEfC4Dmi2WZRgSf4i5iC6Nzbb7ws96kJOiSs2oKA6aCTjBhVx7KDzzKnnxVc88tgZG2hU0PrYdWmfPkni_j0WmXNy7-EKmEwXgRlM_sGCYllPvZ0-FXk1j5ncCQ0VTT10rDye0LDzduP_HazymMNfZ1LtVvzbbI_g9lvjXRjfKEh6uvfRhTOYywzPwK-8x2FJk4B1D97iPMJTzbRpYj6oCHS-Q1rr7SYSrqRwXhhr2XNyauowZl_RB8sg" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71aEHUjISOL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 23">
+          </a>
+          <figcaption>
+            <span class="price">₹749</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/SATAZ-Womens-Castleton-Pleated-Unstiched/dp/B0D8LBXFW2/ref=sr_1_30?crid=AA2MJZWXMNRI&dib=eyJ2IjoiMSJ9.0G9qyYVXYGgZsVWgnHX710OfPtsvo5cjj5dtMPQkVJHaJweizVtEfC4Dmi2WZRgSf4i5iC6Nzbb7ws96kJOiSs2oKA6aCTjBhVx7KDzzKnnxVc88tgZG2hU0PrYdWmfPkni_j0WmXNy7-EKmEwXgRlM_sGCYllPvZ0-FXk1j5ncCQ0VTT10rDye0LDzduP_HazymMNfZ1LtVvzbbI_g9lvjXRjfKEh6uvfRhTOYywzPwK-8x2FJk4B1D97iPMJTzbRpYj6oCHS-Q1rr7SYSrqRwXhhr2XNyauowZl_RB8sg" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61L2oAzMw9L._AC_UL480_FMwebp_QL65_.jpg" alt="Product 24">
+          </a>
+          <figcaption>
+            <span class="price">₹899</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/LEOTUDE-Regular-Cottonblend-T-Shirt-450_GREEY0-2_P_Grey_L/dp/B0DRPDTMD2/ref=sr_1_6?crid=18OXUISPDTQ0V&dib=eyJ2IjoiMSJ9.owhJFB0YkQla7E5zcDjUzzmsUIVC2HLp74p70io0GI1pt7txvTyD2QagPxPkOmd1FzCYBhdt1DX5nM-Ow2bRh-IiacrNL0mi4Z0Mq59aNmODfj96rgbOf48MLKWdK2AecaHGqT7szcHxTQbTL3yUkikDnFl6TfsBL16G7udP3mD9njmcqPCiQoL9F2yrH_qNUUWjk0tFSyZYvcMg-nABIkTGXh01TIf_O36xyNuCYk349KptHZ_kDb50G7NnR2OuCb6-9Zr5X4B7-e8pAgpC6GBvj6cVIV6vVeYVgu3A_eQ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61Uoi+zvYvL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 25">
+          </a>
+          <figcaption>
+            <span class="price">₹1,099</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Lymio-Hoodies-Sweatshirt-Unisex-H-33-35/dp/B0DBDM24TD/ref=sr_1_28?crid=18OXUISPDTQ0V&dib=eyJ2IjoiMSJ9.owhJFB0YkQla7E5zcDjUzzmsUIVC2HLp74p70io0GI1pt7txvTyD2QagPxPkOmd1FzCYBhdt1DX5nM-Ow2bRh-IiacrNL0mi4Z0Mq59aNmODfj96rgbOf48MLKWdK2AecaHGqT7szcHxTQbTL3yUkikDnFl6TfsBL16G7udP3mD9njmcqPCiQoL9F2yrH_qNUUWjk0tFSyZYvcMg-nABIkTGXh01TIf_O36xyNuCYk349KptHZ_kDb50G7NnR2OuCb6-9Zr5X4B7-e8pAgpC6GBvj6cVIV6vVeYVgu3A_eQ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61jeHnpfWNL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 26">
+          </a>
+          <figcaption>
+            <span class="price">₹1,299</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Noble-Monk-Regular-Sleeves-Tshirts/dp/B0DBVTTQ5G/ref=sr_1_38?crid=18OXUISPDTQ0V&dib=eyJ2IjoiMSJ9.owhJFB0YkQla7E5zcDjUzzmsUIVC2HLp74p70io0GI1pt7txvTyD2QagPxPkOmd1FzCYBhdt1DX5nM-Ow2bRh-IiacrNL0mi4Z0Mq59aNmODfj96rgbOf48MLKWdK2AecaHGqT7szcHxTQbTL3yUkikDnFl6TfsBL16G7udP3mD9njmcqPCiQoL9F2yrH_qNUUWjk0tFSyZYvcMg-nABIkTGXh01TIf_O36xyNuCYk349KptHZ_kDb50G7NnR2OuCb6-9Zr5X4B7-e8pAgpC6GBvj6cVIV6vVeYVgu3A_eQ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51qJXo44s2L._AC_UL480_FMwebp_QL65_.jpg" alt="Product 27">
+          </a>
+          <figcaption>
+            <span class="price">₹1,449</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/ANNI-DESIGNER-Embroidered-BAGICHA-RANI-VKS03_XXL_Pink_XX-Large/dp/B0F9PWRY38/ref=sr_1_8?crid=3U6DQ5D4DW4QF&dib=eyJ2IjoiMSJ9.PmF51mmxvWy1n74204WJosIGgqbaJgniyMvkO3WKj9Ex6R7bzn71amhkB8kmud73sAWh2oCbQDr1BqBCmCWsbVBJMRxTf1me6beq33ZEXbgvO_sf37swJcRPBeU6wEjto_e6jfw353x_jiyNF76bLyC7AE8BhobwgbcKE42Mq6EWnKOUvDBweSn3f7RXrrDdai2vOogr-9wER8EIcZ2xJxvJmb9YoLrJ01-6Lm6obTgvCyLwOx8KG1FsI2v-cH0w_nYOnWgPe9zc4SZMB8_eQQORGBrlNdxnA877e4YYd_w" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71mp9GNvFGL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 28">
+          </a>
+          <figcaption>
+            <span class="price">₹799</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/KEDARFAB-Embroidered-Lehenga-Baarati-02/dp/B0FLKGCZDF/ref=sr_1_8?crid=1RI7OEMMBYYFE&dib=eyJ2IjoiMSJ9.slwYaZqluYihsjnH_qITL5Ki1mfXWZkl_TmXC3v-f-Z19G7mykCKlZjAJVEI6Ar9pcI87vSgFkmHZtKHG7_c7adzUvCPngVjiVKNXly5SVm5sJCj3qz-Uq4l_eOjnYb_7oHmDmUumTJSjzu146ZvPL2forcW8yTblYuKRdHGOoNOuAbVd4I2AL14A6vMFdZC-s7jC-ShkkVGJW_LEBO5q0bQRvt1ClXvkfE1lQYrl4Jx4QRaWMXTWDgdJjGJd_nsM1xNqqRXTB27knDL0ov7vW_hMLM6NMYqgm5yCQ3FtnY" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71Bq9c8GxFL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 29">
+          </a>
+          <figcaption>
+            <span class="price">₹699</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/LooknBook-Art-Georgette-Unstitched-Lehenga/dp/B0D422GKNF/ref=sr_1_24?crid=1RI7OEMMBYYFE&dib=eyJ2IjoiMSJ9.slwYaZqluYihsjnH_qITL5Ki1mfXWZkl_TmXC3v-f-Z19G7mykCKlZjAJVEI6Ar9pcI87vSgFkmHZtKHG7_c7adzUvCPngVjiVKNXly5SVm5sJCj3qz-Uq4l_eOjnYb_7oHmDmUumTJSjzu146ZvPL2forcW8yTblYuKRdHGOoNOuAbVd4I2AL14A6vMFdZC-s7jC-ShkkVGJW_LEBO5q0bQRvt1ClXvkfE1lQYrl4Jx4QRaWMXTWDgdJjGJd_nsM1xNqqRXTB27knDL0ov7vW_hMLM6NMYqgm5yCQ3FtnY" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71ngnr4j3jL._AC_UL480_FMwebp_QL65_.jpg" alt="Product 30">
+          </a>
+          <figcaption>
+            <span class="price">₹1,099</span>
+          </figcaption>
+        </figure>
+      </div>
+
+    </main>
+
+    <footer>
+     • Click any image to open the product page to Shop.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #d8e1e2;
+        }
+
+        .login-container {
+            width: 350px;
+            background: white;
+            padding: 30px;
+            margin: 70px auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .input-box {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #555;
+        }
+
+        .links {
+            margin-top: 15px;
+        }
+
+        .links a {
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .back-to-home {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h2>Login</h2>
+
+        <form>
+            <input type="email" class="input-box" placeholder="Email" required>
+            <input type="password" class="input-box" placeholder="Password" required>
+
+            <button type="submit" class="btn">Login</button>
+
+            <div class="links">
+                <p><a href="#">Forgot Password?</a></p>
+                <p><a href="#">Create an Account</a></p>
+            </div>
+        </form>
+    </div>
+    <div class="back-to-home">
+        <a href="index.html">
+            <button style=" 
+        width: 418px;
+        padding: 10px 20px;
+        background: #222;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: -40px;">
+                ← Back to Home
+            </button>
+        </a>
+    </div>
+
+</body>
+
+</html>

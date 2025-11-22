@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beauty — Glow & Care</title>
+  <style>
+    :root{
+      --bg:#fcfbff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#e11d48;
+      --gap:18px;
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#c7a4d9,var(--bg));
+      color:#111827;
+      padding:36px 18px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{ width:100%; max-width:var(--max-width); }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+    header h1{ margin:0; font-size:clamp(20px,3.2vw,28px); }
+    .controls{ display:flex; gap:8px; align-items:center; }
+    .search{ padding:8px 12px; border-radius:10px; border:1px solid #eef2ff; background:white; min-width:220px; }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:var(--gap);
+    }
+    @media (max-width:1000px){ .grid{ grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:620px){ .grid{ grid-template-columns:repeat(1,1fr); } }
+
+    .product{
+      background:var(--card);
+      border-radius:12px;
+      padding:12px;
+      box-shadow: 0 8px 20px rgba(16,24,40,0.06);
+      transition:transform .18s ease, box-shadow .18s ease;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      height:100%;
+    }
+    .product:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(16,24,40,0.12); }
+    .product img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:8px;
+      display:block;
+      transition:transform .18s ease;
+      background:#fafafa;
+    }
+    .product a:focus img, .product a:hover img{ transform:scale(1.02); }
+    figcaption{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      padding-top:6px;
+      font-size:14px;
+      color:var(--muted);
+    }
+    .price{ font-weight:700; color:#0f172a; }
+    .title{ font-size:14px; color:#0b1220; font-weight:600; }
+    footer{ margin-top:26px; text-align:center; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Beauty — Glow & Care</h1>
+      <div class="controls">
+        <input class="search" placeholder="Search beauty products (e.g. foundation, face wash)" />
+      </div>
+    </header>
+
+    <main class="grid">
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4Nzc0MDM1MzcxNTI1NTUzOjE3NjM3NDk2ODk6c3BfYXRmOjMwMDYzMDE0MDI3MzczMjo6MDo6&url=%2FEau-Thermale-Avne-Cleanance-Cleansing%2Fdp%2FB01MQWXZNV%2Fref%3Dsr_1_1_sspa%3Fcrid%3DR65ZFBRA11AP%26dib%3DeyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic%26dib_tag%3Dse%26keywords%3DBeauty%26qid%3D1763749689%26sprefix%3Dbeauty%252Caps%252C314%26sr%3D8-1-spons%26aref%3D4iCmp9MusH%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=4iCmp9MusH&sp_cr=ZAZ" target="_blank">
+            <img src="https://m.media-amazon.com/images/I/61QnlwasygL._AC_UL480_FMwebp_QL65_.jpg" alt="Acne Prevention">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Acne Prevention</div>
+              <div style="font-size:12px;color:var(--muted)">Shade & variants</div>
+            </div>
+            <div class="price">₹599</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/angel-beauty-product-cream-21/p/itm72e2999d28a0c?pid=MSCHDZ9J8BJVKPNX&lid=LSTMSCHDZ9J8BJVKPNXFBNX3T&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_16&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=search-autosuggest&iid=5337c843-b582-4d32-9ef7-3fc379e08464.MSCHDZ9J8BJVKPNX.SEARCH&ppt=sp&ppn=sp&ssid=qqn5m6i2ao0000001763750170202&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/moisturizer-cream/v/n/l/50-cream-21-angel-beauty-product-cream-original-imahdz9j9bps5fcp.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Cream</div>
+              <div style="font-size:12px;color:var(--muted)">Moisturiser / Serum</div>
+            </div>
+            <div class="price">₹348</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/mamaearth-ubtan-facial-kit-turmeric-saffron-glowing-skin/p/itm0c3844865ac32?pid=FCKGHV58Y6HWH2EN&lid=LSTFCKGHV58Y6HWH2ENSWXZL7&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_18&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=organic&iid=5337c843-b582-4d32-9ef7-3fc379e08464.FCKGHV58Y6HWH2EN.SEARCH&ppt=hp&ppn=homepage&ssid=qqn5m6i2ao0000001763750170202&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/facial-kit/7/t/n/60-0-ubtan-facial-kit-with-turmeric-saffron-for-glowing-skin-1-original-imahckyssnnrnzrv.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Mama Earth</div>
+              <div style="font-size:12px;color:var(--muted)">Facial Kit</div>
+            </div>
+            <div class="price">₹332</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/mcaffeine-moment-gift-set-women-men-skin-care-products-ideal/p/itm289c123423ce4?pid=CBKFKHNRPZTZ5WBG&lid=LSTCBKFKHNRPZTZ5WBG9UX9AS&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_23&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=search-autosuggest&iid=5337c843-b582-4d32-9ef7-3fc379e08464.CBKFKHNRPZTZ5WBG.SEARCH&ppt=sp&ppn=sp&ssid=qqn5m6i2ao0000001763750170202&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/combo-kit/2/8/r/-original-imagsjq4f5cyfwze.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Moment - Gift Set</div>
+              <div style="font-size:12px;color:var(--muted)">Skin Care</div>
+            </div>
+            <div class="price">₹1155</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/mcaffeine-couples-coffee-skincare-set-face-wash-scrub-body-wash-sunscreen/p/itm4a3d0d78613bf?pid=CBKGM6XE63GVFN9T&lid=LSTCBKGM6XE63GVFN9TKY36WY&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_24&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=search-autosuggest&iid=5337c843-b582-4d32-9ef7-3fc379e08464.CBKGM6XE63GVFN9T.SEARCH&ppt=sp&ppn=sp&ssid=qqn5m6i2ao0000001763750170202&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/combo-kit/q/p/s/-original-imagsjq4gwyswkge.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Couples Coffee Skincare</div>
+              <div style="font-size:12px;color:var(--muted)">Face Wash</div>
+            </div>
+            <div class="price">₹1037</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/indopower-bnn-168-activated-charcoal-facial-scrub-100g/p/itmb650d0097449b?pid=CBKGJYBZMRQMPQDH&lid=LSTCBKGJYBZMRQMPQDHSC0GAT&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_26&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=search-autosuggest&iid=5337c843-b582-4d32-9ef7-3fc379e08464.CBKGJYBZMRQMPQDH.SEARCH&ppt=sp&ppn=sp&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/l1l1rww0/scrub/r/u/p/100-zax48-activated-charcoal-facial-scrub-indo-power-original-imagd48hqgwhukjh.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Facial Scrub</div>
+              <div style="font-size:12px;color:var(--muted)">Activated Facial Charcoal Scrub</div>
+            </div>
+            <div class="price">₹193</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.flipkart.com/simi-beauty-product-aroma-pearl-magic-skin-whitening-cream/p/itm82b490d5956dd?pid=FRNGUU5TZH4UGGXY&lid=LSTFRNGUU5TZH4UGGXYMPZKU9&marketplace=FLIPKART&q=beauty+product&store=g9b%2Fema%2F5la&srno=s_1_9&otracker=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_2_9_na_na_na&fm=organic&iid=5337c843-b582-4d32-9ef7-3fc379e08464.FRNGUU5TZH4UGGXY.SEARCH&ppt=hp&ppn=homepage&ssid=qqn5m6i2ao0000001763750170202&qH=73b8b7dbaaacf324" target="_blank" rel="noopener">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/moisturizer-cream/w/z/t/30-pearl-glow-whitening-night-cream-aroma-beauty-cream-original-imagpgrsxmgkehpb.jpeg?q=70">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Pearl Glow</div>
+              <div style="font-size:12px;color:var(--muted)">Aroma Beauty Skin</div>
+            </div>
+            <div class="price">₹577</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/O3-Brightening-Lightening-Removal-Eucalyptus/dp/B01LN6ZILU/ref=sr_1_30?crid=R65ZFBRA11AP&dib=eyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic&dib_tag=se&keywords=Beauty&qid=1763749689&sprefix=beauty%2Caps%2C314&sr=8-30" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51SuDr-zJhL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">D-Tan Pack</div>
+              <div style="font-size:12px;color:var(--muted)">Face Pack</div>
+            </div>
+            <div class="price">₹1,364</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Natural-Fixer-Long-Lasting-Hydrating-Refreshing/dp/B07SR3WV5N/ref=sr_1_29_f3_0o_fs_mod_primary_alm?crid=R65ZFBRA11AP&dib=eyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic&dib_tag=se&keywords=Beauty&qid=1763749689&sbo=m6DjfpMzMLDmL8pSMKX8hw%3D%3D&sprefix=beauty%2Caps%2C314&sr=8-29" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51ZtF7SAYqL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Swiss Beauty Natural - Vitamin E</div>
+              <div style="font-size:12px;color:var(--muted)">Brightening serum</div>
+            </div>
+            <div class="price">₹202</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Beauty-Joseon-Dynasty-renewed-version/dp/B08WJQ3XJD/ref=sr_1_37?crid=R65ZFBRA11AP&dib=eyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic&dib_tag=se&keywords=Beauty&qid=1763749689&sprefix=beauty%2Caps%2C314&sr=8-37" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61ohYovVziL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Dynasty Cream</div>
+              <div style="font-size:12px;color:var(--muted)">Korean Face Moisturiser</div>
+            </div>
+            <div class="price">₹1800</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Beauty-Eyebrow-Eyeliner-MakeUp-Black-01/dp/B07SNHSZGN/ref=sr_1_41?crid=R65ZFBRA11AP&dib=eyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic&dib_tag=se&keywords=Beauty&qid=1763749689&sprefix=beauty%2Caps%2C314&sr=8-41" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/518qiakkBsL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Swiss Beauty</div>
+              <div style="font-size:12px;color:var(--muted)">Waterproof Eyebrow & Eyeliner</div>
+            </div>
+            <div class="price">₹296</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Love-Beauty-Planet-Lavender-control/dp/B0DZ32BY3B/ref=sr_1_51_mod_primary_new?crid=R65ZFBRA11AP&dib=eyJ2IjoiMSJ9.F39-nKOl8G5eori4IZ4PFmyjcaWrNTZWsK0Vz8yr1lELafIcoAZW9_LlU0Wu47_mCSWJWykb06SpSicRx2DFM1EDpGkGBBy3Ia_tXt2MW_eXX5WOx5N0SzKzUoQaIYaCAvxYQZwJn6kY8UjWKaA7bIyaHilnfRoSTc_qpJ2Olq1Rsf6ylrMjcEnERRT96ym6D53eLMPGbIhFkoIBcT_KU-k0Faz5EbPrpMwVX_J7c7YPmiArpX_92XAoumelALuTJASJND7Jbo70EPZqQgfPeUgvOTi9AbXoPy5creZW3bs.R3e7V4ApECNKqbJxPhZ5Lgfrgc5iLvmTnVv1c_6JHic&dib_tag=se&keywords=Beauty&qid=1763749689&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=beauty%2Caps%2C314&sr=8-51" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/41uUp-Fr7GL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Love Beauty & Planet</div>
+              <div style="font-size:12px;color:var(--muted)">Argan Oil & Lavender</div>
+            </div>
+            <div class="price">₹270</div>
+          </figcaption>
+        </figure>
+      </div>
+
+    </main>
+
+    <footer>
+    • Click any image to open the product page to Shop.
+    </footer>
+  </div>
+</body>
+</html>

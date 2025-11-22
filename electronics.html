@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore the Latest Gadgets</title>
+  <style>
+    :root{
+      --bg:#fcfbff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#e11d48;
+      --gap:18px;
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#c788d7,var(--bg));
+      color:#111827;
+      padding:36px 18px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{ width:100%; max-width:var(--max-width); }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+    header h1{ margin:0; font-size:clamp(20px,3.2vw,28px); }
+    .controls{ display:flex; gap:8px; align-items:center; }
+    .search{ padding:8px 12px; border-radius:10px; border:1px solid #eef2ff; background:white; min-width:220px; }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:var(--gap);
+    }
+    @media (max-width:1000px){ .grid{ grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:620px){ .grid{ grid-template-columns:repeat(1,1fr); } }
+
+    .product{
+      background:var(--card);
+      border-radius:12px;
+      padding:12px;
+      box-shadow: 0 8px 20px rgba(16,24,40,0.06);
+      transition:transform .18s ease, box-shadow .18s ease;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      height:100%;
+    }
+    .product:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(16,24,40,0.12); }
+    .product img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:8px;
+      display:block;
+      transition:transform .18s ease;
+      background:#fafafa;
+    }
+    .product a:focus img, .product a:hover img{ transform:scale(1.02); }
+    figcaption{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      padding-top:6px;
+      font-size:14px;
+      color:var(--muted);
+    }
+    .price{ font-weight:700; color:#0f172a; }
+    .title{ font-size:14px; color:#0b1220; font-weight:600; }
+    footer{ margin-top:26px; text-align:center; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Explore the Latest Gadgets</h1>
+      <div class="controls">
+        <input class="search" placeholder="Search Gadgets">
+      </div>
+    </header>
+
+    <main class="grid">
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/iPhone-Pro-Max-256-Promotion/dp/B0FQFV2XKS/ref=sr_1_3?crid=1ZCH22UH61J63&dib=eyJ2IjoiMSJ9.f1ForpC7J2NpKKgSE-uQIoj90VdVeODWV75gaGwbIMY4MyW6pasMk6rdF-lD_6uAaMEMXlWnyf1XNFzxJ5YgUimvalM2x5z-t4lIvdyfYcnYcCxHhcjQrhctOxbyVogoNsF4DW4T39TGUsmxcxKdQzrjFGONUg9zb_JoK03QJHIgUeReau_VzpDsEN-uUgFX4jFRdb3fT2TQTe9nl9_IGTvvx1Z_JvuZLOpeGnzXXE4.J6G-iGL1T2epHiEc44dYgnmpEuYiKvWn99utFBBAGGQ&dib_tag=se&keywords=iphone+17pro+max&qid=1763785326&sprefix=iphone+%2Caps%2C242&sr=8-3" target="_blank">
+            <img src="https://m.media-amazon.com/images/I/71R8VsJ07nL._AC_UY327_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">IPhone 17 Pro Max</div>
+              <div style="font-size:12px;color:var(--muted)"></div>
+            </div>
+            <div class="price">₹1,49,900</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/iQOO-Snapdragon-Processor-SuperComputing-Smartphone/dp/B0F83GS24M/ref=sr_1_4?crid=2VD8CHWK3I0M4&dib=eyJ2IjoiMSJ9.xAEbTgLFcPD10c2AwB5THlb5PuKoBSzafivL67RI6zqK_TPxdOLHU2XlPPZySPpceY6Ld06WN8FOsHmeXG0jIxKKd2BLhMh6RFeysFS610_fRdnXus-M1gtlvbUHT--xlzfbDxHjZYU-bOn3L-s04zRNbBWDq40iBmhWfQSKNMz2xXuhyvGANT5bFuF1HlrjVv3aEbFgDbB-2atRLlWptFIoGlM9_Us8J4CHYJZAeLQ.Evc44qIA30_DTNTGMAxDfuPt6a51yN8VZUXoVk9gKhE&dib_tag=se&keywords=iqoo+neo+10&qid=1763785700&sprefix=iqoo%2Caps%2C310&sr=8-4" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/610ELrtuHEL._AC_UY327_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">IQOO Neo 10</div>
+              <div style="font-size:12px;color:var(--muted)">Smartphone | Segment's Highest 144 FPS</div>
+            </div>
+            <div class="price">₹36,000</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Nokia-Payments-Long-Lasting-Wireless-Charcoal/dp/B0CJMGTMHS/ref=sr_1_1?crid=2K1QPMDGLFIBO&dib=eyJ2IjoiMSJ9.l--PTI0tjavDfo9Ri3Qm5wYh7ybiUj1Y0zO5dFEkmamTUFJjKDOaNlgmNTHVj4x8rdAGFyao-5zMWRpbLeYIx-FRUy9xOPhhrkHg-hnFjzfDQA8_ipXE4pJDh9KEvQyl-R_q-S183SoUcgm9Dwaup8-ZW8BJF9IrvYI_DFByW1DjkoOZZmVLUVnsdQPI-EBYYQhnkjq5iytkEF9CRDT7xd4aJ4xRBDkmQuVAx46ZzYZwFawoPR3TeEV_4tm_g2apO2DB9goJT4C7LeqgYW9lvDWlIVxVuYvwU2e1MMZ6k7g.7rtCblZT7nQGEx05mdpcyDCRYtZacwMfauMJSXIYST0&dib_tag=se&keywords=nokia+keypad+mobile&nav_sdd=aps&nsdOptOutParam=true&qid=1763787226&refinements=p_36%3A1318503031&rnid=1318502031&s=electronics&sprefix=noki&sr=1-1" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51GSe9rxsoL._AC_UY327_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Nokia 105 Classic</div>
+              <div style="font-size:12px;color:var(--muted)">Long Lasting Battery | Charcoal</div>
+            </div>
+            <div class="price">₹999</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MToyNTUyNjcyNjg1MzU1MjQ3OjE3NjM3ODc4OTE6c3BfYXRmX2Jyb3dzZToyMDA4MTc4Njk0Mzc5ODo6MDo6&url=%2FPanasonic-Solo-Microwave-NN-SM25JBFDG-Black%2Fdp%2FB08DYCWC9R%2Fref%3Dsr_1_1_sspa%3F_encoding%3DUTF8%26content-id%3Damzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be%26dib%3DeyJ2IjoiMSJ9.1XALfXgJxk24Mo-mL4AuxFcVhqRHOkMjcCrBw3E9FEhyxRUBjTw-sW3ENj6BGjdG2WFy7LoRKfUEyv9I0paBrdZjigNtQ_v6_3ZGtvYorsUUjjA77zw2pEay1hEg1MPYNbSCUG9w6__m6fpCBdiTXCJOZAt7FJb5vgPcRZ2IeCdizW6gmmvix9ZugK3ZH1phIV8FTqz6aJZbVBQYJ3eNeeRtQnOLy70JJt555Fwsyl35vmWAjdAlQa-_qx25i5AsAkeyarghKiiI0nmOzpwLau4L8hvup-5Zvw4JPQ2cdvk.o45JMiXP8da1rknBlImvPWeKTrvWm-PkztsCw1ym3bs%26dib_tag%3Dse%26pd_rd_r%3D7f590345-7e0a-44dd-893c-8d567cb18b56%26pd_rd_w%3DNW1r8%26pd_rd_wg%3DQI2H8%26qid%3D1763787891%26refinements%3Dp_85%253A10440599031%26rps%3D1%26s%3Dkitchen%26sr%3D1-1-spons%26aref%3DIaGIdpNulN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGZfYnJvd3Nl%26psc%3D1&aref=IaGIdpNulN&sp_cr=ZAZ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71u+P-c8jFL._SL1500_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Panasonic Solo </div>
+              <div style="font-size:12px;color:var(--muted)">Microwave</div>
+            </div>
+            <div class="price">₹5790</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Voltas-Window-183-Vectra-Pearl/dp/B0BSJ7KZLJ/ref=sr_1_4?_encoding=UTF8&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&dib=eyJ2IjoiMSJ9.LpujZ4uISPUK8sa_6yNGVTLp2_seTR9samDUOPD7O24PE2kANyrymdZzhCoNMjavhTbQDUTC98L1wpUu09GJDix-J5xXRG41JxXo3y32QO9s87QqlftgAaaV2Cw6qSZlEkMSlIBZts8rN9zIoe4MbR6yGYBv0lur8p0NvqCPQ3b2oUpi-xFpedFXsoggNzIpTP6FF1OhxSBiXqMN6dy_VXw71vlrOaMd5_bfmhkwip1mKsiEcSJdsHQ80TmA6uG5FxaXZid3AZW2vIRwYA7iSkBmTv-fIT4CVr_LSIMmqVU.coV1K_4SI7HBXLO79gXJW6XdY6FBT5qJYoEbaMI0gmo&dib_tag=se&pd_rd_r=0b6c042a-a366-4ca1-a524-c35e24d4c675&pd_rd_w=m6kkK&pd_rd_wg=3KmJH&qid=1763788324&refinements=p_85%3A10440599031&rps=1&s=kitchen&sr=1-4" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61Gh7WuatbL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Voltas Window 183 VectraP earl</div>
+              <div style="font-size:12px;color:var(--muted)">1.5 Ton Window AC</div>
+            </div>
+            <div class="price">₹28990</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MTozNjU0MzY1MjU5NjA3Mjg4OjE3NjM3ODg1ODQ6c3BfYXRmX2Jyb3dzZTozMDA4MjE2NjY5NDk0MzI6OjA6Og&url=%2FLG-Frost-Free-Inverter-Refrigerator-GL-B257HDSY%2Fdp%2FB0BX4FBVQB%2Fref%3Dsr_1_1_sspa%3F_encoding%3DUTF8%26content-id%3Damzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be%26dib%3DeyJ2IjoiMSJ9.FFP80dVXxL9yWJSk2BV_plB6VngN1AraIeGWGz_mutWppjV6b5AHdhhD_AFHWP39_Cfy6ZN-xcZ0EWBr7pavMpFfyKAqXKVEXdmYf94SmTeYLAdkHrjVTF8dJ336TQEHmyNobzJvQ8arPF4y5KyP1KEcLN_9Xstsbc-1iuDTYM1azz6o_kdvIIWoYvgw5ew9X6p1tjSeWjtV_k3dgdVHo6oyLkkKFzczZMmCo-cxt7Kv3dnoHZTMd2uLFV0Aa6J0vc5Ur4yjG09cWkdYA6PLliFnjwtVcZIIxJSegLxKa2o.H-BSbckPMBIthWr1g2a4v5lPCyGRM5xr4iXXfEZ1trk%26dib_tag%3Dse%26pd_rd_r%3D0b6c042a-a366-4ca1-a524-c35e24d4c675%26pd_rd_w%3Dm6kkK%26pd_rd_wg%3D3KmJH%26qid%3D1763788584%26refinements%3Dp_85%253A10440599031%26rps%3D1%26s%3Dkitchen%26sr%3D1-1-spons%26aref%3DVyjwwhWHvY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGZfYnJvd3Nl%26psc%3D1&aref=VyjwwhWHvY&sp_cr=ZAZ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61bg7ue2QwL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">LG Frost Free Inverter </div>
+              <div style="font-size:12px;color:var(--muted)">Refrigerator</div>
+            </div>
+            <div class="price">₹72990</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Samsung-inches-Crystal-Vista-UA43UE81AFULXL/dp/B0F43DMKDJ/ref=s9_acsd_al_ot_c2_x_0_t?_encoding=UTF8&pf_rd_m=A21TJRUUN4KGV&pf_rd_s=merchandised-search-14&pf_rd_r=HQKF8SCTX1KZBMGXQXW0&pf_rd_p=64c18998-dee0-4440-8d3c-31b175d9863b&pf_rd_t=&pf_rd_i=1389396031" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/81jAF+jnHKL.AC_SX500.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Samsung inches Crystal Vista</div>
+              <div style="font-size:12px;color:var(--muted)">Ultra HD Smart LED</div>
+            </div>
+            <div class="price">₹25990</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Apple-MYQY3ZM-A-EarPods-USB-C/dp/B0DCNWN8NZ/ref=lp_1388921031_1_1?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=YZ97Q1XGT4CC65YMC3NX&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/513OSdW4elL._AC_UL480_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Apple Earpode</div>
+              <div style="font-size:12px;color:var(--muted)">USB (Type-C)</div>
+            </div>
+            <div class="price">₹1649</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/OnePlus-Wireless-Bluetooth-Cancellation-Charging/dp/B0D7HZ3KK9/ref=lp_1388921031_1_7?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=YZ97Q1XGT4CC65YMC3NX&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/51RaySTbIVL._AC_UL480_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">One Plus Nord</div>
+              <div style="font-size:12px;color:var(--muted)">Truly Wireless</div>
+            </div>
+            <div class="price">₹2699</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Echo-Dot-5th-Gen-Alexa-smart-speaker/dp/B09B8XJDW5/ref=lp_1389365031_1_3?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=P1WT0KMMVRN2RK80S40P&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/81lGxS2ZisL._AC_UL480_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Amazon Echo Dot</div>
+              <div style="font-size:12px;color:var(--muted)">Smart Speakers (5th gen)</div>
+            </div>
+            <div class="price">₹5499</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Canon-Digital-Camera-RF-S18-45mm-White/dp/B0BZHWQ2D1/ref=lp_4361362031_1_4?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=7K42SQXKP98AHK14T0P3&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61vuQLaJAdL._AC_UL480_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Conon Digital Camera</div>
+              <div style="font-size:12px;color:var(--muted)">Mirrorless</div>
+            </div>
+            <div class="price">₹60990</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Focusify-Digital-Photography-Autofocus-Beginners/dp/B0D2CT2FXR/ref=sr_1_6?crid=11H7JS2BBF94Z&dib=eyJ2IjoiMSJ9.lOBRri3xjrcGmvCQ_myFXbPbc9GHb-wrF8JuvLC3slvoO6LL6rml0SUmQKsWlrWOVUkiZzqGLGaF_g7ukiKmtFrtF_TpBf7Q2K2Ng9__JziekUxy2BvhgJcsxcnRQATLe8qyr_j4gGOPTxjSF4BF73pSTHsX4TRg_vH2TXWnWJMol2xWNE_mtW0svqdUIz2uetJY9crYCsUWxb10eWvcgfYuQTffRXOsdW7wvP2297o.I7vnDf9ZCUvh4vV74z8wF_TmjUWOy9iwTLYRQt7oQnE&dib_tag=se&keywords=canon+camera&qid=1763789893&sprefix=canon+camera%2Caps%2C299&sr=8-6" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71KO7VHuWuL._AC_UY327_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Digital Camera</div>
+              <div style="font-size:12px;color:var(--muted)">Autofocus 20x Zoom</div>
+            </div>
+            <div class="price">₹4442</div>
+          </figcaption>
+        </figure>
+      </div>
+
+    </main>
+
+    <footer>
+    • Click any image to open the product page to Shop.
+    </footer>
+  </div>
+</body>
+</html>

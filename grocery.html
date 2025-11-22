@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore the Latest Gadgets</title>
+  <style>
+    :root{
+      --bg:#fcfbff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#e11d48;
+      --gap:18px;
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#c788d7,var(--bg));
+      color:#111827;
+      padding:36px 18px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{ width:100%; max-width:var(--max-width); }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+    header h1{ margin:0; font-size:clamp(20px,3.2vw,28px); }
+    .controls{ display:flex; gap:8px; align-items:center; }
+    .search{ padding:8px 12px; border-radius:10px; border:1px solid #eef2ff; background:white; min-width:220px; }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:var(--gap);
+    }
+    @media (max-width:1000px){ .grid{ grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:620px){ .grid{ grid-template-columns:repeat(1,1fr); } }
+
+    .product{
+      background:var(--card);
+      border-radius:12px;
+      padding:12px;
+      box-shadow: 0 8px 20px rgba(16,24,40,0.06);
+      transition:transform .18s ease, box-shadow .18s ease;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      height:100%;
+    }
+    .product:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(16,24,40,0.12); }
+    .product img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:8px;
+      display:block;
+      transition:transform .18s ease;
+      background:#fafafa;
+    }
+    .product a:focus img, .product a:hover img{ transform:scale(1.02); }
+    figcaption{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      padding-top:6px;
+      font-size:14px;
+      color:var(--muted);
+    }
+    .price{ font-weight:700; color:#0f172a; }
+    .title{ font-size:14px; color:#0b1220; font-weight:600; }
+    footer{ margin-top:26px; text-align:center; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Shop Daily Essentials in One Place</h1>
+      <div class="controls">
+        <input class="search" placeholder="Search Groceries">
+      </div>
+    </header>
+
+    <main class="grid">
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Flowing-Iodised-Namak-Vacuum-Evaporated/dp/B07575FPC3/ref=sr_1_6_f3_0o_fs?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sprefix=grocery%2Caps%2C271&sr=8-6" target="_blank">
+            <img src="https://m.media-amazon.com/images/I/614mm2hYHyL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Tata Salt</div>
+              <div style="font-size:12px;color:var(--muted)">1Kg Iodised Salt</div>
+            </div>
+            <div class="price">₹25</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/MAGGI-2-minute-Goodness-Choicest-Favourite/dp/B07B4KQRZG/ref=sr_1_8_mod_primary_new?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-8" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/81xdDMf5StL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Maggi</div>
+              <div style="font-size:12px;color:var(--muted)">2 Minute Insatant Noodles</div>
+            </div>
+            <div class="price">₹154</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Odonil-Air-Freshener-Blocks-Neem/dp/B09NBKYJ6K/ref=sr_1_9_f3_0o_fs_mod_primary_alm?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=m6DjfpMzMLDmL8pSMKX8hw%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-9" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/81K053tkadL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Odonil</div>
+              <div style="font-size:12px;color:var(--muted)">Bathroom Air Freshner</div>
+            </div>
+            <div class="price">₹165</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Quaker-Oats-Pouch-1kg/dp/B00QPS8BAW/ref=sr_1_19_mod_primary_new?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-19" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71d0wtpbxJL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Quaker Oats</div>
+              <div style="font-size:12px;color:var(--muted)">Natural Wholegrain</div>
+            </div>
+            <div class="price">₹152</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Kelloggs-Muesli-21-Fruit-Pouch/dp/B083JP2NZX/ref=sr_1_20_mod_primary_new?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-20" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71BsckBgy3L._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Fruit Nut & Seeds</div>
+              <div style="font-size:12px;color:var(--muted)">Power Breakfast</div>
+            </div>
+            <div class="price">₹326</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4NTk3NjAxMTg0OTA0OTUxOjE3NjM3OTAxMjM6c3BfbXRmOjMwMDEyODY5NDExMzYzMjo6MDo6&url=%2FFabeato-Afghani-Sun-Dried-Figs-Anjeer%2Fdp%2FB0CG14ZKZW%2Fref%3Dsr_1_24_sspa%3Fcrid%3DO0LWJPTY3W7S%26dib%3DeyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU%26dib_tag%3Dse%26keywords%3Dgrocery%26qid%3D1763790123%26sprefix%3Dgrocery%252Caps%252C271%26sr%3D8-24-spons%26aref%3DuyUxaUT1CQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=uyUxaUT1CQ&sp_cr=ZAZ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61r2Qdqi07L._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Fabeato Afghani Sun-Dried Figs</div>
+              <div style="font-size:12px;color:var(--muted)">Anjeer (All Natural & Good)</div>
+            </div>
+            <div class="price">₹365</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/NRIP-Anjeer-Dried-Figs-200/dp/B09WDZK4NJ/ref=sr_1_30?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sprefix=grocery%2Caps%2C271&sr=8-30" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/8150ABL+9-L._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">NRIP Premium</div>
+              <div style="font-size:12px;color:var(--muted)">Anjeer | Low in Fat</div>
+            </div>
+            <div class="price">₹299</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Ariel-Detergent-Removes-Specially-designed/dp/B0CSPG8D76/ref=sr_1_37_f3_0o_fs_mod_primary_alm?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=m6DjfpMzMLDmL8pSMKX8hw%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-37" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/611TjgxRCSL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Ariel Power Gel Liquid</div>
+              <div style="font-size:12px;color:var(--muted)">Detergent</div>
+            </div>
+            <div class="price">₹517</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Wonderland-Walnut-Kernels-200g/dp/B01M4L3WIN/ref=sr_1_38?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sprefix=grocery%2Caps%2C271&sr=8-38" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61DMsCxzCCL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Wonderland Foods</div>
+              <div style="font-size:12px;color:var(--muted)">Walnut Kernels</div>
+            </div>
+            <div class="price">₹325</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Colgate-Maxfresh-Spicy-Fresh-Toothpaste/dp/B0755J7HRX/ref=sr_1_41_f3_0o_fs_mod_primary_alm?crid=O0LWJPTY3W7S&dib=eyJ2IjoiMSJ9.OCYx9YGyra6e4NUVP-eB1JAC35CyNXG5xC39ekyx8CIk_63g5DPFimPPyfCeNsVDKJFrzD2vFiH9Ka_OjKlQv-B7F-k9yt4WH2CLhNkqloxiJQVWLEaO_FyA4oOQy7scU9aO5I8y-j9rUopUayUYbKuNIiCdTk5-4WBL_kgmHbAD-L-5jxNOqosw3raxqNwZL5PPm2IFT5zsg74VL0rT_w7pNsuMC1za3bRq7heAYQlLlUATr8Q5mgPp7mKvLf5owvUgLVjlI9y4t8iuRNkJaPfKBg1WOGEwf8Sz_onRKUM.2wmc9TFbjq4Pf3zd_4WdvzeAgYJEIeLR45lPXuiZrAU&dib_tag=se&keywords=grocery&qid=1763790123&sbo=m6DjfpMzMLDmL8pSMKX8hw%3D%3D&sprefix=grocery%2Caps%2C271&sr=8-41" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/61fFhFnhIvL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Colgate Max Fresh</div>
+              <div style="font-size:12px;color:var(--muted)"></div>
+            </div>
+            <div class="price">₹158</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo3NTQzNjE2MjA1ODE4Njg1OjE3NjM3OTAxMjM6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA3NTMzOTUzMjYxMzI6OjE6Og&url=%2FYogabar-Kishmish-Seedless-Potassium-Immunity%2Fdp%2FB0CBRXH9TN%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.9b27384e-008a-4e4f-8d54-68a57c429828%253Aamzn1.sym.9b27384e-008a-4e4f-8d54-68a57c429828%26crid%3DO0LWJPTY3W7S%26cv_ct_cx%3Dgrocery%26keywords%3Dgrocery%26pd_rd_i%3DB0CBRXH9TN%26pd_rd_r%3D6b4754b9-d033-4693-8561-d87db2935280%26pd_rd_w%3DZ9vBt%26pd_rd_wg%3DVkHkL%26pf_rd_p%3D9b27384e-008a-4e4f-8d54-68a57c429828%26pf_rd_r%3DBTYXJTXZS70S61T92H74%26qid%3D1763790123%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dgrocery%252Caps%252C271%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DF6glkGKLTu%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=F6glkGKLTu&sp_cr=ZAZ" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/91kex6hHLHL._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">Yogabar Premium Black Raisins</div>
+              <div style="font-size:12px;color:var(--muted)">Kishmis | 100% Fresh Pure Seedless </div>
+            </div>
+            <div class="price">₹391</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="product">
+        <figure>
+          <a href="https://www.amazon.in/Happilo-Premium-International-Omani-Dates/dp/B0758J61YD/ref=sr_1_5_mod_primary_new?crid=151GHYRWT6OTP&dib=eyJ2IjoiMSJ9.DUWEfra8YsmxM49G2lLYJek2SPSJ1cbQELCP25lQKUNEiuHPeOELDdJqICHPH6IArsHQicgYiTVjIqZHmJuXkcYmDMkIGV_g7BQ8CRhjlPqSYe8i2cNR7Ed9Daq3zzYGZUT5U9n2o8zgO9fzkt_SFCGgMFPCKv5RNNdceS0iJgti-yCA9MX1DT2qVn-DWfjctymIHNATt1EEIUr12Scn10rbW2EjgJX2Y7MssRtTL35TVvg4ezXxV8cdcZMCtxOdDlirAEQstq01e9LTJLwAtFRlNwLeVqDJ_Urp2wKFNoM.3NnCKWB-P_Qn6CcZX6kyKCE6S33Ivdwddeu0LR8nDhw&dib_tag=se&keywords=dates&qid=1763795840&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dates%2Caps%2C287&sr=8-5" target="_blank" rel="noopener">
+            <img src="https://m.media-amazon.com/images/I/71SNRXkeV3L._AC_UL480_FMwebp_QL65_.jpg">
+          </a>
+          <figcaption>
+            <div>
+              <div class="title">International Omani Dates</div>
+              <div style="font-size:12px;color:var(--muted)">Dry Fruits</div>
+            </div>
+            <div class="price">₹125</div>
+          </figcaption>
+        </figure>
+      </div>
+
+    </main>
+
+    <footer>
+    • Click any image to open the product page to Shop.
+    </footer>
+  </div>
+</body>
+</html>
